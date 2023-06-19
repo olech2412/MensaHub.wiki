@@ -1,1 +1,1 @@
-Welcome to the EssensGetter-API wiki!
+Welcome to the MensaHub-Gateway wiki!
